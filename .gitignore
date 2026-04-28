@@ -1,0 +1,18 @@
+# ambiente
+.env
+config/.env
+
+# python
+__pycache__/
+*.pyc
+
+# dados
+data/
+*.csv
+
+# ambiente virtual
+venv/
+
+# sistema
+.DS_Store
+Thumbs.db
